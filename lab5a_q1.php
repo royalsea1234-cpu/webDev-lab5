@@ -9,7 +9,7 @@
         $matric  = "BI230055";
         $course  = "Web Development";
         $year    = 3;
-        $address = "No. 1, Jalan Contoh, 86400 Parit Raja, Johor";
+        $address = "Home 18, Jalan Universiti 44";
     ?>
 
     <table border="1">
