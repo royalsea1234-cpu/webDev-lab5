@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+    margin: 40px;
+}
+
+.card {
+    background: #fff;
+    max-width: 420px;
+    padding: 24px 28px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.wide {
+    max-width: 760px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #2e3192;
+}
+
+label {
+    display: inline-block;
+    width: 110px;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    padding: 6px;
+    margin: 4px 0;
+    width: 220px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button,
+input[type="submit"] {
+    margin-top: 10px;
+    padding: 7px 18px;
+    background: #2e3192;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: #1f2170;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background: #2e3192;
+    color: #fff;
+}
+
+tr:nth-child(even) td {
+    background: #f2f3fb;
+}
+
+a {
+    color: #2e3192;
+}
+
+.error {
+    color: #c0392b;
+}
+
+.success {
+    color: #1e8449;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
