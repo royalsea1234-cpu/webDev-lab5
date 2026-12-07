@@ -5,11 +5,10 @@
 </head>
 <body>
     <?php
-        // TODO: replace these with your own details
-        $name    = "Your Full Name";
-        $matric  = "AI230000";
-        $course  = "Bachelor of Computer Science (Information Security)";
-        $year    = 2;
+        $name    = "ABDELRAHMAN MOHAMED ABDELDIN OSMAN";
+        $matric  = "BI230055";
+        $course  = "Web Development";
+        $year    = 3;
         $address = "No. 1, Jalan Contoh, 86400 Parit Raja, Johor";
     ?>
 
